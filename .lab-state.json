@@ -5,5 +5,7 @@
   "publisherPrefix": "almlab",
   "repo": "RicardoBranco1999/alm-lab",
   "txcAuth": "heather.craig@ngtraining1.onmicrosoft.com",
-  "tenantId": "957a313a-971b-4add-b513-038b581bc3e7"
+  "tenantId": "957a313a-971b-4add-b513-038b581bc3e7",
+  "mainRulesetId": 18266268,
+  "mainRulesetName": "alm-lab-main-protection"
 }
